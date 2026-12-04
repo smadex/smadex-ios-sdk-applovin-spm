@@ -38,7 +38,7 @@ Add the package dependency using the required adapter version:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/smadex/smadex-ios-sdk-applovin-spm.git", exact: "13.7.1")
+    .package(url: "https://github.com/smadex/smadex-ios-sdk-applovin-spm.git", exact: "13.7.2")
 ]
 ```
 
